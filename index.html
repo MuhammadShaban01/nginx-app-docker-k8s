@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NGINX Deployment Dashboard | V3</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Arial,sans-serif}
+body{background:linear-gradient(135deg,#0b1220,#0f3d8f,#0b7db7);background-size:300% 300%;animation:bg 12s ease infinite;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.card{max-width:820px;width:100%;background:rgba(255,255,255,.08);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.45);overflow:hidden}
+.header{padding:28px;background:linear-gradient(90deg,#0f172a,#1d4ed8);text-align:center}
+.header h1{font-size:2.2rem;color:#7dd3fc}
+.header p{margin-top:8px;color:#dbeafe}
+.badge{display:inline-block;margin-top:16px;padding:10px 18px;border-radius:25px;background:#16a34a;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:24px}
+.box{background:rgba(255,255,255,.07);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,.08)}
+.box h3{color:#7dd3fc;margin-bottom:10px}
+.info{padding:0 24px 24px}
+table{width:100%;border-collapse:collapse}
+td{padding:12px;border-bottom:1px solid rgba(255,255,255,.08)}
+td:first-child{color:#7dd3fc;font-weight:bold;width:40%}
+.footer{padding:20px;text-align:center;color:#cbd5e1;border-top:1px solid rgba(255,255,255,.08)}
+.footer strong{color:#7dd3fc}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.header h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="header">
+<h1>🚀 NGINX Deployment Dashboard</h1>
+<p>Version 3 • Docker • Kubernetes • NGINX</p>
+<div class="badge">🟢 Production Ready</div>
+</div>
+
+<div class="grid">
+<div class="box"><h3>🐳 Docker</h3><p>Containerized application with versioned images.</p></div>
+<div class="box"><h3>☸ Kubernetes</h3><p>Rolling updates, self-healing and scaling.</p></div>
+<div class="box"><h3>🌐 NGINX</h3><p>High-performance web server serving this application.</p></div>
+</div>
+
+<div class="info">
+<table>
+<tr><td>Application</td><td>nginx-app</td></tr>
+<tr><td>Image</td><td>shabanm1/my-nginx-app:v3</td></tr>
+<tr><td>Namespace</td><td>nginx-demo</td></tr>
+<tr><td>Replicas</td><td>5 Running</td></tr>
+<tr><td>Deployment</td><td>Rolling Update</td></tr>
+<tr><td>Platform</td><td>Minikube Kubernetes</td></tr>
+<tr><td>Status</td><td>Healthy ✅</td></tr>
+</table>
+</div>
+
+<div class="footer">
+<strong>Muhammad Shaban</strong><br>
+DevOps Engineer | Docker | Kubernetes | Azure | Terraform | Jenkins | Linux
+</div>
+</div>
+</body>
+</html>
